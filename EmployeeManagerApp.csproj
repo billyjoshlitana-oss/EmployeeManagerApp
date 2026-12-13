@@ -18,4 +18,8 @@
     </PackageReference>
   </ItemGroup>
 
+	<ItemGroup>
+		<Compile Remove="EmployeeManagerApp.Tests\**" />
+	</ItemGroup>
+
 </Project>
