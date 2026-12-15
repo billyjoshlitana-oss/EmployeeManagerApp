@@ -20,6 +20,9 @@
 
 	<ItemGroup>
 		<Compile Remove="EmployeeManagerApp.Tests\**" />
+		<Content Remove="EmployeeManagerApp.Tests\**" />
+		<EmbeddedResource Remove="EmployeeManagerApp.Tests\**" />
+		<None Remove="EmployeeManagerApp.Tests\**" />
 	</ItemGroup>
 
 </Project>
